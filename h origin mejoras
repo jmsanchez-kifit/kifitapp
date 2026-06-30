@@ -1,0 +1,10 @@
+[33mdbe3cca[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmejoras[m[33m)[m fix: arreglos de seguridad backend y migraciones FK
+[33m478bc78[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Moved @import before utilities
+[33m9bf69f3[m Changes
+[33m6dafe6d[m Agregó borrado de notificación
+[33mbca5c57[m Changes
+[33m8444dce[m Changes
+[33m4a58c6e[m Changes
+[33ma392d29[m[33m ([m[1;31morigin/mejoras[m[33m)[m feat: ocultar reservas + sistema de membresías desde compras KIFIT
+[33ma423fd2[m feat: salidas deportivas en comunidad
+[33m5ea3c03[m feat: mejoras UI agendamiento + auth con rate limiting

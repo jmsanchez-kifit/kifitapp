@@ -1,0 +1,1 @@
+ALTER TABLE public.exercise_logs DROP CONSTRAINT IF EXISTS exercise_logs_user_id_exercise_id_fecha_serie_numero_key;

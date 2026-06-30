@@ -1,0 +1,1 @@
+ALTER TABLE public.exercises ADD COLUMN bloque integer NOT NULL DEFAULT 1;
